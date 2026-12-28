@@ -185,6 +185,7 @@ The following tools require human confirmation before execution:
 - `Confluence_CreatePage`
 - `Confluence_RenamePage`
 - `Confluence_UpdatePageContent`
+- `Confluence_UpdatePageTitle`
 
 
 ## Getting Started
